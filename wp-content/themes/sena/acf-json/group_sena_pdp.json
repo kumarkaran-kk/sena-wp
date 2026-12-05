@@ -1,0 +1,829 @@
+{
+    "key": "group_sena_pdp",
+    "title": "Product Page — Shared Content",
+    "fields": [
+        {
+            "key": "field_sena_pdp_section_breadcrumbs",
+            "label": "Breadcrumbs",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_sena_pdp_017",
+            "label": "Home breadcrumb URL",
+            "name": "pdp_017",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_018",
+            "label": "Collection breadcrumb URL",
+            "name": "pdp_018",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_section_product-summary",
+            "label": "Product Summary",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_sena_pdp_label_1",
+            "label": "WARISAN COLLECTION",
+            "name": "pdp_label_1",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_001",
+            "label": "Description",
+            "name": "pdp_001",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_label_2",
+            "label": "Buy Now",
+            "name": "pdp_label_2",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_section_specifications-link",
+            "label": "Specifications Link",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_sena_pdp_label_3",
+            "label": "Explore materials &amp; craftsmanship",
+            "name": "pdp_label_3",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_019",
+            "label": "Explore materials &amp; craftsmanship ↗ — destination",
+            "name": "pdp_019",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_section_related-watches",
+            "label": "Related Watches",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_sena_pdp_002",
+            "label": "Heading",
+            "name": "pdp_002",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_003",
+            "label": "Eyebrow \/ small heading",
+            "name": "pdp_003",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_label_4",
+            "label": "View all watches ↗",
+            "name": "pdp_label_4",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_020",
+            "label": "View all watches ↗ — destination",
+            "name": "pdp_020",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_025",
+            "label": "⟶",
+            "name": "pdp_025",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_section_precision-feature",
+            "label": "Precision Feature",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_sena_pdp_004",
+            "label": "Eyebrow \/ small heading",
+            "name": "pdp_004",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_005",
+            "label": "Heading",
+            "name": "pdp_005",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_006",
+            "label": "Paragraph 2",
+            "name": "pdp_006",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_label_5",
+            "label": "Explore Details",
+            "name": "pdp_label_5",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_021",
+            "label": "Explore Details ↗ — destination",
+            "name": "pdp_021",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_section_latest-updates",
+            "label": "Latest Updates",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_sena_pdp_007",
+            "label": "Heading",
+            "name": "pdp_007",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_008",
+            "label": "Description",
+            "name": "pdp_008",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_022",
+            "label": "#adventure-title — destination",
+            "name": "pdp_022",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_section_adventure-feature",
+            "label": "Adventure Feature",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_sena_pdp_009",
+            "label": "Eyebrow \/ small heading",
+            "name": "pdp_009",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_010",
+            "label": "Heading",
+            "name": "pdp_010",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_011",
+            "label": "Paragraph 2",
+            "name": "pdp_011",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_label_6",
+            "label": "Ownership &amp; Care",
+            "name": "pdp_label_6",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_023",
+            "label": "Ownership &amp; Care ↗ — destination",
+            "name": "pdp_023",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_section_life-with-sena",
+            "label": "Life with SENA",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "left",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_sena_pdp_012",
+            "label": "Heading",
+            "name": "pdp_012",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Edit the text directly. Press Enter for a line break. The theme preserves the section layout. Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_sena_pdp_013",
+            "label": "Gallery image 1",
+            "name": "pdp_013",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "id",
+            "library": "all",
+            "preview_size": "medium",
+            "mime_types": "jpg,jpeg,png,webp,avif",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0
+        },
+        {
+            "key": "field_sena_pdp_014",
+            "label": "Gallery image 2",
+            "name": "pdp_014",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "id",
+            "library": "all",
+            "preview_size": "medium",
+            "mime_types": "jpg,jpeg,png,webp,avif",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0
+        },
+        {
+            "key": "field_sena_pdp_015",
+            "label": "Gallery image 3",
+            "name": "pdp_015",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "id",
+            "library": "all",
+            "preview_size": "medium",
+            "mime_types": "jpg,jpeg,png,webp,avif",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0
+        },
+        {
+            "key": "field_sena_pdp_016",
+            "label": "Gallery image 4",
+            "name": "pdp_016",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "id",
+            "library": "all",
+            "preview_size": "medium",
+            "mime_types": "jpg,jpeg,png,webp,avif",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0
+        },
+        {
+            "key": "field_sena_pdp_label_7",
+            "label": "Our story ↗",
+            "name": "pdp_label_7",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_sena_pdp_024",
+            "label": "Our story ↗ — destination",
+            "name": "pdp_024",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shared across all watch product pages.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "sena-product-content"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [],
+    "active": true,
+    "description": "",
+    "show_in_rest": false,
+    "modified": 1796237491
+}

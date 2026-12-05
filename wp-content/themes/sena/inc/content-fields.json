@@ -1,0 +1,1400 @@
+{
+  "home": [
+    {
+      "name": "home_001",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Hero"
+    },
+    {
+      "name": "home_002",
+      "type": "textarea",
+      "label": "Subtitle",
+      "section": "Hero"
+    },
+    {
+      "name": "home_031",
+      "type": "image",
+      "label": "Hero image",
+      "section": "Hero"
+    },
+    {
+      "name": "home_038",
+      "type": "text",
+      "label": "Explore watches link",
+      "section": "Hero"
+    },
+    {
+      "name": "home_039",
+      "type": "text",
+      "label": "Corner arrow link",
+      "section": "Hero"
+    },
+    {
+      "name": "home_003",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "About Us"
+    },
+    {
+      "name": "home_004",
+      "type": "textarea",
+      "label": "Description",
+      "section": "About Us"
+    },
+    {
+      "name": "home_043",
+      "type": "text",
+      "label": "Read More button label",
+      "section": "About Us"
+    },
+    {
+      "name": "home_005",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "home_006",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "home_007",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "home_video_url",
+      "type": "url",
+      "label": "Video embed URL",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "home_040",
+      "type": "text",
+      "label": "YouTube button URL",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "home_label_1",
+      "type": "text",
+      "label": "Watch on YouTube",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "home_032",
+      "type": "image",
+      "label": "Film poster image",
+      "section": "Craftsmanship Film"
+    },
+    {
+      "name": "home_033",
+      "type": "file",
+      "label": "Craftsmanship video file",
+      "section": "Craftsmanship Film"
+    },
+    {
+      "name": "home_041",
+      "type": "text",
+      "label": "Video fallback URL",
+      "section": "Craftsmanship Film"
+    },
+    {
+      "name": "home_label_2",
+      "type": "text",
+      "label": "Watch the SENA craftsmanship film",
+      "section": "Craftsmanship Film"
+    },
+    {
+      "name": "home_008",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Elegance Meets Precision"
+    },
+    {
+      "name": "home_009",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Elegance Meets Precision"
+    },
+    {
+      "name": "home_042",
+      "type": "text",
+      "label": "Collection button URL",
+      "section": "Elegance Meets Precision"
+    },
+    {
+      "name": "home_label_3",
+      "type": "text",
+      "label": "Explore Our Collection",
+      "section": "Elegance Meets Precision"
+    },
+    {
+      "name": "home_010",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Rotating Watch Showcase"
+    },
+    {
+      "name": "home_011",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Rotating Watch Showcase"
+    },
+    {
+      "name": "home_label_4",
+      "type": "text",
+      "label": "AVAILABLE",
+      "section": "Rotating Watch Showcase"
+    },
+    {
+      "name": "home_012",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Rotating Watch Showcase"
+    },
+    {
+      "name": "home_label_5",
+      "type": "text",
+      "label": "Buy Now",
+      "section": "Rotating Watch Showcase"
+    },
+    {
+      "name": "home_013",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Coming Soon"
+    },
+    {
+      "name": "home_014",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Coming Soon"
+    },
+    {
+      "name": "home_034",
+      "type": "image",
+      "label": "Coming Soon image",
+      "section": "Coming Soon"
+    },
+    {
+      "name": "home_015",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Legacy",
+      "instructions": "Edit this section’s heading here. Manage its rotating photos and quotes under Site Settings → Legacy slideshow."
+    },
+    {
+      "name": "home_035",
+      "type": "image",
+      "label": "Lifestyle image",
+      "section": "Legacy"
+    },
+    {
+      "name": "home_label_6",
+      "type": "text",
+      "label": "Decorative quotation mark",
+      "section": "Legacy"
+    },
+    {
+      "name": "home_037",
+      "type": "image",
+      "label": "Feature watch image",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_016",
+      "type": "textarea",
+      "label": "Quality Materials — title",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_017",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_018",
+      "type": "textarea",
+      "label": "Modern Design — title",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_019",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_020",
+      "type": "textarea",
+      "label": "High-Precision Movement — title",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_021",
+      "type": "textarea",
+      "label": "Paragraph 3",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_022",
+      "type": "textarea",
+      "label": "Everyday Comfort — title",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_023",
+      "type": "textarea",
+      "label": "Paragraph 4",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_024",
+      "type": "textarea",
+      "label": "Hypoallergenic — title",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_025",
+      "type": "textarea",
+      "label": "Paragraph 5",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_026",
+      "type": "textarea",
+      "label": "Malaysian Heritage — title",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_027",
+      "type": "textarea",
+      "label": "Paragraph 6",
+      "section": "Watch Features"
+    },
+    {
+      "name": "home_028",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Journal"
+    },
+    {
+      "name": "home_029",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Journal"
+    },
+    {
+      "name": "home_030",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Journal"
+    },
+    {
+      "name": "home_label_8",
+      "type": "text",
+      "label": "View All Blogs",
+      "section": "Journal"
+    }
+  ],
+  "warisan": [
+    {
+      "name": "warisan_001",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Collection Hero"
+    },
+    {
+      "name": "warisan_002",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Collection Hero"
+    },
+    {
+      "name": "warisan_003",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Collection Hero"
+    },
+    {
+      "name": "warisan_010",
+      "type": "image",
+      "label": "Hero image",
+      "section": "Collection Hero"
+    },
+    {
+      "name": "warisan_label_1",
+      "type": "text",
+      "label": "Explore timepieces ↓",
+      "section": "Collection Hero"
+    },
+    {
+      "name": "warisan_011",
+      "type": "text",
+      "label": "Explore timepieces ↓ — destination",
+      "section": "Collection Hero"
+    },
+    {
+      "name": "warisan_label_2",
+      "type": "text",
+      "label": "316L stainless steel",
+      "section": "Quality Highlights"
+    },
+    {
+      "name": "warisan_label_3",
+      "type": "text",
+      "label": "AR-coated sapphire crystal",
+      "section": "Quality Highlights"
+    },
+    {
+      "name": "warisan_label_4",
+      "type": "text",
+      "label": "Japanese Miyota Automatic",
+      "section": "Quality Highlights"
+    },
+    {
+      "name": "warisan_label_5",
+      "type": "text",
+      "label": "2-year international warranty",
+      "section": "Quality Highlights"
+    },
+    {
+      "name": "warisan_004",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Watch Catalogue"
+    },
+    {
+      "name": "warisan_005",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Watch Catalogue"
+    },
+    {
+      "name": "warisan_006",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Watch Catalogue"
+    },
+    {
+      "name": "warisan_013",
+      "type": "text",
+      "label": "All watches",
+      "section": "Watch Catalogue"
+    },
+    {
+      "name": "warisan_007",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Craftsmanship Banner"
+    },
+    {
+      "name": "warisan_008",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Craftsmanship Banner"
+    },
+    {
+      "name": "warisan_009",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Craftsmanship Banner"
+    },
+    {
+      "name": "warisan_label_6",
+      "type": "text",
+      "label": "Explore specifications",
+      "section": "Craftsmanship Banner"
+    },
+    {
+      "name": "warisan_012",
+      "type": "text",
+      "label": "Explore specifications — destination",
+      "section": "Craftsmanship Banner"
+    },
+    {
+      "name": "warisan_label_7",
+      "type": "text",
+      "label": "THE WARISAN COLLECTION",
+      "section": "Craftsmanship Banner"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "heritage_001",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Hero"
+    },
+    {
+      "name": "heritage_002",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Hero"
+    },
+    {
+      "name": "heritage_003",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Hero"
+    },
+    {
+      "name": "heritage_021",
+      "type": "image",
+      "label": "Hero image",
+      "section": "Hero"
+    },
+    {
+      "name": "heritage_004",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Our Story"
+    },
+    {
+      "name": "heritage_005",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Our Story"
+    },
+    {
+      "name": "heritage_006",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Our Story"
+    },
+    {
+      "name": "heritage_007",
+      "type": "textarea",
+      "label": "Paragraph 3",
+      "section": "Our Story"
+    },
+    {
+      "name": "heritage_008",
+      "type": "textarea",
+      "label": "Paragraph 4",
+      "section": "Our Story"
+    },
+    {
+      "name": "heritage_009",
+      "type": "textarea",
+      "label": "BLOCKQUOTE: “A true legacy isn’t meant to be locked away—it is built to be worn, lived in, and passe",
+      "section": "Legacy Quote"
+    },
+    {
+      "name": "heritage_010",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Assembled in Malaysia"
+    },
+    {
+      "name": "heritage_011",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Assembled in Malaysia"
+    },
+    {
+      "name": "heritage_012",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Assembled in Malaysia"
+    },
+    {
+      "name": "heritage_013",
+      "type": "textarea",
+      "label": "Paragraph 3",
+      "section": "Assembled in Malaysia"
+    },
+    {
+      "name": "heritage_014",
+      "type": "textarea",
+      "label": "Paragraph 4",
+      "section": "Assembled in Malaysia"
+    },
+    {
+      "name": "heritage_022",
+      "type": "image",
+      "label": "Packaging image",
+      "section": "Assembled in Malaysia"
+    },
+    {
+      "name": "heritage_label_1",
+      "type": "text",
+      "label": "Discover the craftsmanship ↗",
+      "section": "Assembled in Malaysia"
+    },
+    {
+      "name": "heritage_023",
+      "type": "text",
+      "label": "Discover the craftsmanship ↗ — destination",
+      "section": "Assembled in Malaysia"
+    },
+    {
+      "name": "heritage_015",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "heritage_016",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "heritage_017",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "heritage_video_url",
+      "type": "url",
+      "label": "Video embed URL",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "heritage_label_2",
+      "type": "text",
+      "label": "Watch on YouTube ↗",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "heritage_024",
+      "type": "text",
+      "label": "Watch on YouTube ↗ — destination",
+      "section": "Founder Story & Video"
+    },
+    {
+      "name": "heritage_018",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Collection Banner"
+    },
+    {
+      "name": "heritage_019",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Collection Banner"
+    },
+    {
+      "name": "heritage_020",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Collection Banner"
+    },
+    {
+      "name": "heritage_label_3",
+      "type": "text",
+      "label": "Explore timepieces",
+      "section": "Collection Banner"
+    },
+    {
+      "name": "heritage_025",
+      "type": "text",
+      "label": "Explore timepieces — destination",
+      "section": "Collection Banner"
+    },
+    {
+      "name": "heritage_label_4",
+      "type": "text",
+      "label": "THE WARISAN COLLECTION",
+      "section": "Collection Banner"
+    }
+  ],
+  "specifications": [
+    {
+      "name": "specifications_001",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Page Introduction"
+    },
+    {
+      "name": "specifications_002",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Page Introduction"
+    },
+    {
+      "name": "specifications_003",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Page Introduction"
+    },
+    {
+      "name": "specifications_004",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_005",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_006",
+      "type": "textarea",
+      "label": "Subheading",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_007",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_008",
+      "type": "textarea",
+      "label": "Subheading",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_009",
+      "type": "textarea",
+      "label": "Paragraph 3",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_010",
+      "type": "textarea",
+      "label": "Subheading",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_011",
+      "type": "textarea",
+      "label": "Paragraph 4",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_012",
+      "type": "textarea",
+      "label": "Subheading",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_013",
+      "type": "textarea",
+      "label": "Paragraph 5",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_014",
+      "type": "textarea",
+      "label": "Subheading",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_015",
+      "type": "textarea",
+      "label": "Paragraph 6",
+      "section": "Materials & Engineering"
+    },
+    {
+      "name": "specifications_016",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Owner’s Guide Banner"
+    },
+    {
+      "name": "specifications_017",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Owner’s Guide Banner"
+    },
+    {
+      "name": "specifications_018",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Owner’s Guide Banner"
+    },
+    {
+      "name": "specifications_label_1",
+      "type": "text",
+      "label": "Explore the owner’s guide",
+      "section": "Owner’s Guide Banner"
+    },
+    {
+      "name": "specifications_019",
+      "type": "text",
+      "label": "Explore the owner’s guide — destination",
+      "section": "Owner’s Guide Banner"
+    },
+    {
+      "name": "specifications_label_2",
+      "type": "text",
+      "label": "THE WARISAN COLLECTION",
+      "section": "Owner’s Guide Banner"
+    }
+  ],
+  "owners_guide": [
+    {
+      "name": "owners_guide_001",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Page Introduction"
+    },
+    {
+      "name": "owners_guide_002",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Page Introduction"
+    },
+    {
+      "name": "owners_guide_003",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Page Introduction"
+    },
+    {
+      "name": "owners_guide_label_1",
+      "type": "text",
+      "label": "Strap changes",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_034",
+      "type": "text",
+      "label": "Strap changes — destination",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_label_2",
+      "type": "text",
+      "label": "Compass bezel",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_035",
+      "type": "text",
+      "label": "Compass bezel — destination",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_label_3",
+      "type": "text",
+      "label": "Everyday care",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_036",
+      "type": "text",
+      "label": "Everyday care — destination",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_label_4",
+      "type": "text",
+      "label": "Warranty",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_037",
+      "type": "text",
+      "label": "Warranty — destination",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_label_5",
+      "type": "text",
+      "label": "Service",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_038",
+      "type": "text",
+      "label": "Service — destination",
+      "section": "Section Navigation"
+    },
+    {
+      "name": "owners_guide_004",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Strap Changes"
+    },
+    {
+      "name": "owners_guide_005",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Strap Changes"
+    },
+    {
+      "name": "owners_guide_006",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Strap Changes"
+    },
+    {
+      "name": "owners_guide_007",
+      "type": "textarea",
+      "label": "Rest your watch — title",
+      "section": "Strap Changes"
+    },
+    {
+      "name": "owners_guide_008",
+      "type": "textarea",
+      "label": "Paragraph 3",
+      "section": "Strap Changes"
+    },
+    {
+      "name": "owners_guide_009",
+      "type": "textarea",
+      "label": "Release the strap — title",
+      "section": "Strap Changes"
+    },
+    {
+      "name": "owners_guide_010",
+      "type": "textarea",
+      "label": "Paragraph 4",
+      "section": "Strap Changes"
+    },
+    {
+      "name": "owners_guide_011",
+      "type": "textarea",
+      "label": "Make the switch — title",
+      "section": "Strap Changes"
+    },
+    {
+      "name": "owners_guide_012",
+      "type": "textarea",
+      "label": "Paragraph 5",
+      "section": "Strap Changes"
+    },
+    {
+      "name": "owners_guide_013",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Compass Bezel"
+    },
+    {
+      "name": "owners_guide_014",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Compass Bezel"
+    },
+    {
+      "name": "owners_guide_015",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Compass Bezel"
+    },
+    {
+      "name": "owners_guide_016",
+      "type": "textarea",
+      "label": "Paragraph 3",
+      "section": "Compass Bezel"
+    },
+    {
+      "name": "owners_guide_017",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Everyday Care"
+    },
+    {
+      "name": "owners_guide_018",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Everyday Care"
+    },
+    {
+      "name": "owners_guide_019",
+      "type": "textarea",
+      "label": "Water resistance — title",
+      "section": "Everyday Care"
+    },
+    {
+      "name": "owners_guide_020",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Everyday Care"
+    },
+    {
+      "name": "owners_guide_021",
+      "type": "textarea",
+      "label": "Leather and canvas — title",
+      "section": "Everyday Care"
+    },
+    {
+      "name": "owners_guide_022",
+      "type": "textarea",
+      "label": "Paragraph 3",
+      "section": "Everyday Care"
+    },
+    {
+      "name": "owners_guide_023",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Warranty"
+    },
+    {
+      "name": "owners_guide_024",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Warranty"
+    },
+    {
+      "name": "owners_guide_025",
+      "type": "textarea",
+      "label": "2-Year International Warranty — title",
+      "section": "Warranty"
+    },
+    {
+      "name": "owners_guide_026",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Warranty"
+    },
+    {
+      "name": "owners_guide_027",
+      "type": "textarea",
+      "label": "Paragraph 3",
+      "section": "Warranty"
+    },
+    {
+      "name": "owners_guide_028",
+      "type": "textarea",
+      "label": "Paragraph 4",
+      "section": "Warranty"
+    },
+    {
+      "name": "owners_guide_029",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Service & Repairs",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "owners_guide_030",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Service & Repairs",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "owners_guide_031",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Service & Repairs",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "owners_guide_033",
+      "type": "textarea",
+      "label": "Paragraph 3",
+      "section": "Service & Repairs",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "owners_guide_label_6",
+      "type": "text",
+      "label": "Contact & support ↗",
+      "section": "Service & Repairs",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "owners_guide_039",
+      "type": "text",
+      "label": "Contact &amp; support ↗ — destination",
+      "section": "Service & Repairs",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    }
+  ],
+  "contact": [
+    {
+      "name": "contact_001",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Page Introduction"
+    },
+    {
+      "name": "contact_002",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Page Introduction"
+    },
+    {
+      "name": "contact_003",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Page Introduction"
+    },
+    {
+      "name": "contact_004",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Purchase Enquiries"
+    },
+    {
+      "name": "contact_005",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Purchase Enquiries"
+    },
+    {
+      "name": "contact_006",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Purchase Enquiries"
+    },
+    {
+      "name": "contact_label_1",
+      "type": "text",
+      "label": "Visit IGNITE ↗",
+      "section": "Purchase Enquiries"
+    },
+    {
+      "name": "contact_013",
+      "type": "text",
+      "label": "Visit IGNITE ↗ — destination",
+      "section": "Purchase Enquiries"
+    },
+    {
+      "name": "contact_007",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Service & Warranty",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "contact_008",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Service & Warranty",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "contact_010",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Service & Warranty",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "contact_label_2",
+      "type": "text",
+      "label": "Service instructions ↗",
+      "section": "Service & Warranty",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "contact_014",
+      "type": "text",
+      "label": "Service instructions ↗ — destination",
+      "section": "Service & Warranty",
+      "instructions": "The office address is shared and is edited under Site Settings → Brand & contact."
+    },
+    {
+      "name": "contact_011",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "FAQ Introduction"
+    },
+    {
+      "name": "contact_012",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "FAQ Introduction"
+    }
+  ],
+  "pdp": [
+    {
+      "name": "pdp_017",
+      "type": "text",
+      "label": "Home breadcrumb URL",
+      "section": "Breadcrumbs",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_018",
+      "type": "text",
+      "label": "Collection breadcrumb URL",
+      "section": "Breadcrumbs",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_label_1",
+      "type": "text",
+      "label": "WARISAN COLLECTION",
+      "section": "Product Summary",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_001",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Product Summary",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_label_2",
+      "type": "text",
+      "label": "Buy Now",
+      "section": "Product Summary",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_label_3",
+      "type": "text",
+      "label": "Explore materials & craftsmanship",
+      "section": "Specifications Link",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_019",
+      "type": "text",
+      "label": "Explore materials &amp; craftsmanship ↗ — destination",
+      "section": "Specifications Link",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_002",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Related Watches",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_003",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Related Watches",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_label_4",
+      "type": "text",
+      "label": "View all watches ↗",
+      "section": "Related Watches",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_020",
+      "type": "text",
+      "label": "View all watches ↗ — destination",
+      "section": "Related Watches",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_025",
+      "type": "text",
+      "label": "⟶",
+      "section": "Related Watches",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_004",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Precision Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_005",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Precision Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_006",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Precision Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_label_5",
+      "type": "text",
+      "label": "Explore Details",
+      "section": "Precision Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_021",
+      "type": "text",
+      "label": "Explore Details ↗ — destination",
+      "section": "Precision Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_007",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Latest Updates",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_008",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Latest Updates",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_022",
+      "type": "text",
+      "label": "#adventure-title — destination",
+      "section": "Latest Updates",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_009",
+      "type": "textarea",
+      "label": "Eyebrow / small heading",
+      "section": "Adventure Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_010",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Adventure Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_011",
+      "type": "textarea",
+      "label": "Paragraph 2",
+      "section": "Adventure Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_label_6",
+      "type": "text",
+      "label": "Ownership & Care",
+      "section": "Adventure Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_023",
+      "type": "text",
+      "label": "Ownership &amp; Care ↗ — destination",
+      "section": "Adventure Feature",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_012",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Life with SENA",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_013",
+      "type": "image",
+      "label": "Gallery image 1",
+      "section": "Life with SENA",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_014",
+      "type": "image",
+      "label": "Gallery image 2",
+      "section": "Life with SENA",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_015",
+      "type": "image",
+      "label": "Gallery image 3",
+      "section": "Life with SENA",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_016",
+      "type": "image",
+      "label": "Gallery image 4",
+      "section": "Life with SENA",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_label_7",
+      "type": "text",
+      "label": "Our story ↗",
+      "section": "Life with SENA",
+      "instructions": "Shared across all watch product pages."
+    },
+    {
+      "name": "pdp_024",
+      "type": "text",
+      "label": "Our story ↗ — destination",
+      "section": "Life with SENA",
+      "instructions": "Shared across all watch product pages."
+    }
+  ],
+  "footer": [
+    {
+      "name": "footer_001",
+      "type": "textarea",
+      "label": "Heading",
+      "section": "Footer Introduction"
+    },
+    {
+      "name": "footer_002",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Footer Introduction"
+    },
+    {
+      "name": "footer_005",
+      "type": "text",
+      "label": "Footer logo destination",
+      "section": "Logo Link"
+    },
+    {
+      "name": "footer_007",
+      "type": "text",
+      "label": "Privacy Policy",
+      "section": "Policies & Warranty"
+    },
+    {
+      "name": "footer_008",
+      "type": "text",
+      "label": "Shipping Policy",
+      "section": "Policies & Warranty"
+    },
+    {
+      "name": "footer_009",
+      "type": "text",
+      "label": "Terms & Conditions",
+      "section": "Policies & Warranty"
+    },
+    {
+      "name": "footer_label_1",
+      "type": "text",
+      "label": "2-Year Warranty",
+      "section": "Policies & Warranty"
+    },
+    {
+      "name": "footer_006",
+      "type": "text",
+      "label": "2-Year Warranty — destination",
+      "section": "Policies & Warranty"
+    },
+    {
+      "name": "footer_003",
+      "type": "textarea",
+      "label": "Description",
+      "section": "Footer Bottom"
+    },
+    {
+      "name": "footer_004",
+      "type": "textarea",
+      "label": "Copyright text",
+      "section": "Footer Bottom"
+    },
+    {
+      "name": "footer_010",
+      "type": "text",
+      "label": "Close button symbol",
+      "section": "Popup Controls"
+    }
+  ]
+}

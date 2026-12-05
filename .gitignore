@@ -1,0 +1,25 @@
+# Track only SENA's custom application code. Keep WordPress/runtime data local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/wp-content/
+/wp-content/*
+!/wp-content/themes/
+!/wp-content/plugins/
+/wp-content/themes/*
+!/wp-content/themes/sena/
+/wp-content/plugins/*
+!/wp-content/plugins/sena-content/
+
+# Generated or sensitive files, including inside tracked code directories.
+**/node_modules/
+**/vendor/
+**/.env
+**/.env.*
+**/*.log
+**/*.sql
+**/*.sql.gz
+**/*.zip
+**/.DS_Store
+**/Thumbs.db
