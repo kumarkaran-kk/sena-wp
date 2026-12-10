@@ -7,6 +7,7 @@
  */
 defined('ABSPATH') || exit;
 require __DIR__.'/permissions.php';
+require __DIR__.'/media.php';
 add_action('init','sena_register_content');
 function sena_register_content(): void {
     register_post_type('sena_watch',['labels'=>['name'=>'Watches','singular_name'=>'Watch','add_new_item'=>'Add Watch','edit_item'=>'Edit Watch'], 'public'=>true,'has_archive'=>false,'rewrite'=>['slug'=>'watches'],'menu_icon'=>'dashicons-clock','supports'=>['title','thumbnail','page-attributes'],'show_in_rest'=>true,'capability_type'=>['sena_watch','sena_watches'],'map_meta_cap'=>true]);
